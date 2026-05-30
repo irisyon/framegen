@@ -6,14 +6,14 @@
 # already hosted, so nothing here builds or serves JS.
 #
 # Run it either way:
-#   curl -fsSL https://raw.githubusercontent.com/<your-username>/framegen/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/irisyon/framegen/main/install.sh | bash
 #   ./install.sh        # from inside a cloned repo
 #
 # Override defaults with env vars:
 #   FRAMEGEN_REPO=https://github.com/you/framegen.git  FRAMEGEN_DIR=~/framegen  ./install.sh
 set -euo pipefail
 
-REPO="${FRAMEGEN_REPO:-https://github.com/<your-username>/framegen.git}"
+REPO="${FRAMEGEN_REPO:-https://github.com/irisyon/framegen.git}"
 DIR="${FRAMEGEN_DIR:-$HOME/framegen}"
 
 # If we're already inside the repo (./install.sh), use it in place; otherwise clone/update.

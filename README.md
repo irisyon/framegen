@@ -33,12 +33,12 @@ everyone — the compute is yours, so there's no bill for a host to pay and noth
 
 ### Use it in one command
 
-Open the hosted UI at `https://<your-github-username>.github.io/framegen/`. It shows
+Open the hosted UI at `https://irisyon.github.io/framegen/`. It shows
 **"No engine connected"** with this command — paste it into a terminal and the engine starts
 on your machine (the UI only needs Python; it doesn't build anything):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<your-username>/framegen/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/irisyon/framegen/main/install.sh | bash
 ```
 
 The hosted UI auto-connects to `http://localhost:8765`. From there, the in-app **⚙ Setup** panel
