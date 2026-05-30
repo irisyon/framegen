@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+server/static/
+
+# User uploads directory — no longer used (uploads go directly to ComfyUI)
+server/uploads/
+
+# OS
+.DS_Store
+
+# Local tooling
+.claude/
